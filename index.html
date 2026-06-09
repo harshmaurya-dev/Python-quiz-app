@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <div class="quiz-header">
+            <h1>Interactive Quiz App</h1>
+            <div class="progress">
+                Question <span id="current">1</span>/<span id="total">10</span>
+            </div>
+        </div>
+
+        <div id="quiz-box">
+            <h2 id="question">Question Text</h2>
+
+            <div id="options" class="options"></div>
+
+            <button id="next-btn">Next Question</button>
+        </div>
+
+        <div id="result-box" class="hidden">
+            <h2>Quiz Completed 🎉</h2>
+            <p>Your Score:</p>
+            <h1 id="score"></h1>
+            <button onclick="restartQuiz()">Restart Quiz</button>
+        </div>
+    </div>
+
+<script src="brain.js"></script>
+</body>
+</html>
